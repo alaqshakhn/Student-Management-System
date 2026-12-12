@@ -1,0 +1,110 @@
+
+.navbar {
+  height: 75px;
+  width: 100%;
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+  border-bottom: 1px solid #eeeeF5;
+}
+
+/* Search */
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #f5f6fc;
+  padding: 11px 15px;
+  border-radius: 9px;
+  width: 320px;
+
+  color: #777c91;
+}
+
+.navbar-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Right section */
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.notification-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: #555b70;
+  cursor: pointer;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef5757;
+}
+
+/* Admin profile */
+
+.admin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.admin-avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e8e5ff;
+  color: #6558e8;
+  font-weight: bold;
+}
+
+.admin-details h4 {
+  font-size: 13px;
+  color: #252b40;
+}
+
+.admin-details p {
+  font-size: 11px;
+  color: #9296a8;
+}
+
+.college-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6558E8;
+}
+
+.college-info h3 {
+  color: #202D55;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}

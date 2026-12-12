@@ -1,0 +1,149 @@
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.dashboard-welcome h1 {
+  font-size: 25px;
+  color: #252b40;
+  margin-bottom: 8px;
+}
+
+.dashboard-welcome p {
+  font-size: 14px;
+  color: #85899b;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.dashboard-middle {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.attendance-card,
+.quick-info-card {
+  background: #ffffff;
+  padding: 23px;
+  border-radius: 13px;
+  border: 1px solid #eeeeF5;
+}
+
+.attendance-card h3,
+.quick-info-card h3 {
+  color: #252b40;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.attendance-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.attendance-circle {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    #6558e8 0% 92%,
+    #f0a6b9 92% 100%
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.attendance-circle > div {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.attendance-circle h2 {
+  color: #252b40;
+  font-size: 25px;
+}
+
+.attendance-circle p {
+  color: #9296a8;
+  font-size: 12px;
+}
+
+.attendance-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.attendance-legend p {
+  color: #62677a;
+  font-size: 13px;
+}
+
+.present-dot,
+.absent-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.present-dot {
+  background: #6558e8;
+}
+
+.absent-dot {
+  background: #f0a6b9;
+}
+
+.quick-info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid #eeeeF5;
+  font-size: 13px;
+  color: #85899b;
+}
+
+.quick-info-item strong {
+  color: #30364b;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .stats-grid,
+  .dashboard-middle {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 21px;
+  }
+}
